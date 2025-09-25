@@ -1,0 +1,42 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Sakura Mochi Recipe</title>
+  </head>
+  <body>
+        <img src="https://veggiekinsblog.com/wp-content/uploads/2022/04/Sakura-Mochi-5-800x1199.jpg" alt="sakura mochi image">
+    <h1>Sakura Mochi Recipe</h1>
+
+    <p>Welcome to the ultimate guide for making Sakura Mochi ! These bite-sized treats are perfect for satisfying your sweet tooth without overindulging. Follow this simple recipe to create delicious sakura mochi that everyone will love.</p>
+    <h2>Ingredients</h2>
+    <ul>
+      <li>Glutinous broken rice</li>
+      <li>Sugar</li>
+      <li>Smooth red bean paste</li>
+      <li>Sakura leaves</li>
+      <li>Sakura powder</li>
+      <li>Beetroot juice</li>
+      <li>Filtered water</li>
+    </ul>
+
+    <h2>Instructions</h2>
+    <ol>
+      <li>First, begin by preparing your rice. Soak your rice overnight in cool water, making sure there’s ample water on top of the rice (so that all grains are covered).</li>
+      <li>Mix together water, beetroot juice, sakura powder, and cane sugar and set aside.</li>
+      <li>Soak your sakura leaves in warm water and let sit while you work on the rice</li>
+      <li>Drain the rice and remove all excess water then transfer to a food processor. Pulse a few times to break down, but avoid pulsing too much. You want coarse, broken rice, but not flour.</li>
+      <li>Add the broken rice to a large, microwave-safe bowl and add your beetroot water mixture to the bowl. Cover with a damp kitchen towel and microwave for 2 minutes. Mix with a spatula, cover, and microwave for another 2 minutes. The cooked rice should be nice and sticky, and you should be able to pull it away from the sides of the bowl with the spatula.</li>
+      <li>Divide the rice into 4-5 equal parts and using damp hands, roll each piece into balls. Cover with a damp towel when not in use.</li>
+      <li>To assemble, grab one portion of mochi rice, flatten it into a large circle in your hands, and scoop about a tablespoon of red bean paste into the center. Fold edges around the center and tightly press so that no red bean paste escapes.</li>
+      <li>Take a sakura leaf, pat dry, and wrap your mochi with the veins and stem facing outwards.</li>
+      <li>Repeat until all of the rice has been used! Let the mochi sit for about 10-15 minutes to absorb the sakura leaf flavor and enjoy.</li>
+    </ol>
+    </body>
+    </html>
+
+
+** end of index.html **
+
